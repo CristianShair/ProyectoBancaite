@@ -3,12 +3,21 @@
 <?import javafx.scene.layout.*?>
 
 <VBox
-spacing="25"
-aligment="CENTER"
+spacing="15"
+alignment="CENTER"
+xmlns:fx="http//javafx.com/fxml/1"
+fx:controller="com.proyecto.controllers.MainController"
 >
+    <Label text="Bienvenido/a a Bancaité! Por favor completa el registro."/>
+    <Label text=" "/>
+    <Label text=" "/>
     <Label text="Ingresa tu usuario"/>
+    <TextField></TextField>
+    <Label text="Ingresa tu correo"/>
     <TextField></TextField>
     <Label text="Ingresa tu contraseña"/>
     <TextField></TextField>
-    <Button text="Ingresar"></Button>
+    <Label text="Confirma tu contraseña"/>
+    <TextField></TextField>
+    <Button text="Ingresar" onAction="#saludar"></Button>
 </VBox>

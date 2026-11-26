@@ -1,15 +1,13 @@
 package com.proyecto;
 
+import java.sql.Connection;
+
+import com.proyecto.database.DBConnect;
+
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
-import javafx.geometry.Pos;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
-import javafx.scene.control.Alert;
-import javafx.scene.control.Button;
-import javafx.scene.control.Label;
-import javafx.scene.control.TextField;
-import javafx.scene.layout.VBox;
 import javafx.stage.Stage;
 
 
@@ -20,6 +18,13 @@ public class App extends Application {
 
     @Override
     public void start(Stage stage) {
+        try {
+            Connection connection = DBConnect.connect();
+            System.out.println("Si jala :3");
+        } catch (Exception e){
+            e.printStackTrace();
+            System.err.println("No se pudo conectar.");
+        }
         /*var layout = new VBox();
         layout.setSpacing(15);
         layout.setAlignment(Pos.CENTER);
@@ -66,9 +71,19 @@ public class App extends Application {
 
         layout.getChildren().addAll(lblName, inputName, lblEmail, inputEmail, lblPhone, inputPhone, lblPassword, inputPassword, lblPassword2, inputPassword2, btnSave);
         layout.setSpacing(20);*/
+        
+        
         var loader = new FXMLLoader(getClass().getResource("/pages/Login.fxml"));
-        Parent root = loader.load();
-        var scene = new Scene(root, 800, 600);
+        Parent root;
+        try{
+            root = loader.load();
+        } catch (Exception e){
+            System.out.println("File couldn't be loaded. Stack trace:");
+            e.printStackTrace();
+            return;
+        }
+        var scene = new Scene(root, 412, 915);
+        scene.getStylesheets().add(getClass().getResource("/css/styles.css").toExternalForm());
         stage.setScene(scene);
         stage.show();
     }

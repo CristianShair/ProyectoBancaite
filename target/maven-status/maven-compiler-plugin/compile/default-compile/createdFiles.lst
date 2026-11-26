@@ -1,3 +1,5 @@
+com/proyecto/database/DBConnect.class
 module-info.class
-com/proyecto/SystemInfo.class
 com/proyecto/App.class
+com/proyecto/controllers/MainController.class
+com/proyecto/SystemInfo.class
