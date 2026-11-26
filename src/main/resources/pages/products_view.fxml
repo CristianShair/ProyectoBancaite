@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox
+xmlns:fx="http://javafx.com/fxml"
+fx:controller="com.proyecto.controllers.ProductController"
+>
+<Label text="Administrador de productos"/>
+<GridPane>
+    <Label text="Nombre producto" GridPane.rowIndex="0"/>
+    <TextField fx:id="txtPrice" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+
+    <Label text="Precio" GridPane.rowIndex="1"/>
+    <TextField fx:id="txtPrice" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+
+    <Label text="Cantidad" GridPane.rowIndex="2"/>
+    <TextField fx:id="txtPrice" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+</GridPane>
+<HBox>
+    <Button text="Guardar" onAction="#create"/>
+    <Button text="Actualizar" onAction="#update"/>
+    <Button text="Eliminar" onAction="#delete"/>
+</HBox>
+</VBox>

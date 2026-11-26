@@ -20,7 +20,7 @@ public class ProductDAO {
             ps.setString(1, prd.getName());
             ps.setDouble(2, prd.getPrice());
             ps.setInt(3, prd.getQuantity());
-            return ps.executeUpdate() < 0;
+            return ps.executeUpdate() > 0;
         } catch (SQLException e) {
             System.out.println("Error al importar producto.");
             e.printStackTrace();
@@ -57,9 +57,23 @@ public class ProductDAO {
             ps.setDouble(2, prd.getPrice());
             ps.setInt(3, prd.getQuantity());
             ps.setInt(4, prd.getId());
-            return ps.executeUpdate() < 0;
+            return ps.executeUpdate() > 0;
         } catch (SQLException e) {
             System.out.println("Error al importar producto.");
+            e.printStackTrace();
+            return false;
+        }
+    }
+
+    public boolean deleteProduct(int id){
+        String query = "DELETE FROM productos WHERE id = ?";
+        try {
+            Connection conn = DBConnect.connect();
+            PreparedStatement ps = conn.prepareStatement(query);
+            ps.setInt(1, id);
+            return ps.executeUpdate() > 0;
+        } catch (SQLException e) {
+            System.out.println("Error al eliminar producto.");
             e.printStackTrace();
             return false;
         }
