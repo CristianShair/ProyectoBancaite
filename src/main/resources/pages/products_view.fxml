@@ -18,9 +18,36 @@ fx:controller="com.proyecto.controllers.ProductController"
     <Label text="Cantidad" GridPane.rowIndex="2"/>
     <TextField fx:id="txtPrice" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
 </GridPane>
-<HBox>
-    <Button text="Guardar" onAction="#create"/>
-    <Button text="Actualizar" onAction="#update"/>
-    <Button text="Eliminar" onAction="#delete"/>
-</HBox>
+    <HBox>
+        <Button text="Guardar" onAction="#create"/>
+        <Button text="Actualizar" onAction="#update"/>
+        <Button text="Eliminar" onAction="#delete"/>
+    </HBox>
+
+    <TableView
+        fx:id="productsTable"
+    >
+    <columns>
+        <TableColumn
+        text="ID"
+        fx:id="colId"
+        prefwith="80"
+        />
+        <TableColumn
+        text="Nombre"
+        fx:id="colName"
+        prefwith="250"
+        />
+        <TableColumn
+        text="Precio"
+        fx:id="colPrice"
+        prefwith="120"
+        />
+        <TableColumn
+        text="Cantidad"
+        fx:id="colQuantity"
+        prefwith="120"
+        />
+    </columns>
+    </TableView>
 </VBox>
