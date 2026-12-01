@@ -31,22 +31,22 @@ fx:controller="com.proyecto.controllers.ProductController"
         <TableColumn
         text="ID"
         fx:id="colId"
-        prefwith="80"
+
         />
         <TableColumn
         text="Nombre"
         fx:id="colName"
-        prefwith="250"
+
         />
         <TableColumn
         text="Precio"
         fx:id="colPrice"
-        prefwith="120"
+
         />
         <TableColumn
         text="Cantidad"
         fx:id="colQuantity"
-        prefwith="120"
+
         />
     </columns>
     </TableView>

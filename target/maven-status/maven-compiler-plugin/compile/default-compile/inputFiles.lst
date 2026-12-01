@@ -1,5 +1,8 @@
 /home/kittle/VSCode_files/SistemaBancario3A/src/main/java/com/proyecto/controllers/MainController.java
 /home/kittle/VSCode_files/SistemaBancario3A/src/main/java/com/proyecto/database/DBConnect.java
 /home/kittle/VSCode_files/SistemaBancario3A/src/main/java/com/proyecto/App.java
+/home/kittle/VSCode_files/SistemaBancario3A/src/main/java/com/proyecto/controllers/ProductController.java
+/home/kittle/VSCode_files/SistemaBancario3A/src/main/java/com/proyecto/models/Product.java
+/home/kittle/VSCode_files/SistemaBancario3A/src/main/java/com/proyecto/dao/ProductDAO.java
 /home/kittle/VSCode_files/SistemaBancario3A/src/main/java/module-info.java
 /home/kittle/VSCode_files/SistemaBancario3A/src/main/java/com/proyecto/SystemInfo.java

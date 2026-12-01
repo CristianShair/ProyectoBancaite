@@ -73,7 +73,7 @@ public class App extends Application {
         layout.setSpacing(20);*/
         
         
-        var loader = new FXMLLoader(getClass().getResource("/pages/Login.fxml"));
+        var loader = new FXMLLoader(getClass().getResource("/pages/products_view.fxml"));
         Parent root;
         try{
             root = loader.load();
