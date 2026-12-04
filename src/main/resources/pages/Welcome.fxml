@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.*?>
+
+<VBox
+spacing="15"
+alignment="CENTER"
+xmlns:fx="http//javafx.com/fxml/1"
+fx:controller="com.proyecto.controllers.WelcomeScreenController"
+>
+    <ImageView fitWidth="280" fitHeight="160" preserveRatio="true" mouseTransparent="true">
+        <image>
+            <Image url="@../css/images/BancaiteLogo.png"/>
+        </image>
+    </ImageView>
+    <Label text="Hola! Ya tienes una cuenta con nosostros?"/>
+    <Label text=""/>
+    <HBox alignment="CENTER" spacing="10">
+        <Button fx:id="btnLogin" text="Si, ingresar" onAction="#login"></Button>
+        <Button fx:id="btnSignup" text="No, crear cuenta nueva" onAction="#signup"></Button>
+    </HBox>
+</VBox>

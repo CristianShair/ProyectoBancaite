@@ -1,13 +1,10 @@
 package com.proyecto.controllers;
 
+import javafx.fxml.FXML;
 import javafx.scene.control.Alert;
+import javafx.scene.control.Button;
+import javafx.scene.control.TextField;
 
 public class MainController {
     
-    public void saludar(){
-        Alert alert = new Alert(Alert.AlertType.CONFIRMATION);
-        alert.setTitle("Test");
-        alert.setContentText("Hola");
-        alert.showAndWait();
-    }
 }

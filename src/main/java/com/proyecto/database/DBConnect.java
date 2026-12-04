@@ -5,7 +5,7 @@ import java.sql.DriverManager;
 import java.sql.SQLException;
 
 public class DBConnect {
-    private static final String urlConnection = "jdbc:mysql://localhost:4000/ejemplo";
+    private static final String urlConnection = "jdbc:mysql://localhost:4000/Bancaite";
     private static final String user = "kittle";
     private static final String password = "1234567";
 

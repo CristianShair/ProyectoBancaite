@@ -8,6 +8,7 @@ import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;
 import javafx.scene.Scene;
+import javafx.scene.control.Alert;
 import javafx.stage.Stage;
 
 
@@ -15,6 +16,9 @@ import javafx.stage.Stage;
  * JavaFX App
  */
 public class App extends Application {
+    private static Scene scene;
+    public FXMLLoader loader = new FXMLLoader(getClass().getResource("/pages/Welcome.fxml"));
+    public Parent root;
 
     @Override
     public void start(Stage stage) {
@@ -71,10 +75,7 @@ public class App extends Application {
 
         layout.getChildren().addAll(lblName, inputName, lblEmail, inputEmail, lblPhone, inputPhone, lblPassword, inputPassword, lblPassword2, inputPassword2, btnSave);
         layout.setSpacing(20);*/
-        
-        
-        var loader = new FXMLLoader(getClass().getResource("/pages/products_view.fxml"));
-        Parent root;
+            
         try{
             root = loader.load();
         } catch (Exception e){
@@ -82,10 +83,30 @@ public class App extends Application {
             e.printStackTrace();
             return;
         }
-        var scene = new Scene(root, 412, 915);
+        scene = new Scene(root, 800, 600);
         scene.getStylesheets().add(getClass().getResource("/css/styles.css").toExternalForm());
         stage.setScene(scene);
+        stage.setResizable(false);
         stage.show();
+    }
+
+    public static void newScene(String newScene){
+        try{
+            Parent root = FXMLLoader.load(App.class.getResource(("/pages/" + newScene + ".fxml")));
+            scene.setRoot(root);
+        } catch (Exception e){
+            System.out.println("File couldn't be loaded. Stack trace:");
+            e.printStackTrace();
+            return;
+        }
+    }
+
+    public static void alert(String title, String msg){
+        Alert alert = new Alert(Alert.AlertType.INFORMATION);
+        alert.setTitle(title);
+        alert.setHeaderText(null);
+        alert.setContentText(msg);
+        alert.showAndWait();
     }
 
     public static void main(String[] args) {
