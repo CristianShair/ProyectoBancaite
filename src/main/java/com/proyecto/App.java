@@ -1,8 +1,10 @@
 package com.proyecto;
 
+import java.security.SecureRandom;
 import java.sql.Connection;
 
 import com.proyecto.database.DBConnect;
+import com.proyecto.models.Account;
 
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
@@ -16,6 +18,8 @@ import javafx.stage.Stage;
  * JavaFX App
  */
 public class App extends Application {
+    public static Account currentAcc;
+    public static Account selectedAcc;
     private static Scene scene;
     public FXMLLoader loader = new FXMLLoader(getClass().getResource("/pages/Welcome.fxml"));
     public Parent root;
@@ -97,8 +101,13 @@ public class App extends Application {
         } catch (Exception e){
             System.out.println("File couldn't be loaded. Stack trace:");
             e.printStackTrace();
-            return;
         }
+    }
+
+    public static String genCode(){
+        SecureRandom rand = new SecureRandom();
+        String code = String.format("%04d", rand.nextInt(10000));
+        return code;
     }
 
     public static void alert(String title, String msg){

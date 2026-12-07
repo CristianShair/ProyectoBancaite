@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox
+alignment="TOP_CENTER"
+spacing="15"
+xmlns:fx="http://javafx.com/fxml/1"
+fx:controller="com.proyecto.controllers.AccDetailsController"
+>
+    <VBox alignment="TOP_LEFT">
+        <Button text="&lt; Volver" onAction="#goBack"/>
+    </VBox>
+    <VBox
+    alignment="CENTER"
+    spacing="15"
+    >
+        <Label fx:id="dataDisplay"/>
+        <Button text="Actualizar o modificar un dato" onAction="#updateField"/>
+        <Label text="Esta es una acción definitiva, ten cuidado." styleClass="tinyText"/>
+        <Button text="Eliminar cuenta" onAction="#purgeAcc" styleClass="button_important"/>
+        <HBox alignment="CENTER">
+            <TextField fx:id="purgeConfirm" maxWidth="280"/>
+            <Button text=">" onAction="#confirmPurge" styleClass="button_important"/>
+        </HBox>
+    </VBox>
+</VBox>

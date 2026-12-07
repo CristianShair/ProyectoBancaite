@@ -6,7 +6,7 @@
 <VBox
 spacing="15"
 alignment="CENTER"
-xmlns:fx="http//javafx.com/fxml/1"
+xmlns:fx="http://javafx.com/fxml/1"
 fx:controller="com.proyecto.controllers.WelcomeScreenController"
 >
     <ImageView fitWidth="280" fitHeight="160" preserveRatio="true" mouseTransparent="true">

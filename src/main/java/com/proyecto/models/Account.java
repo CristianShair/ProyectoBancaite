@@ -1,5 +1,8 @@
 package com.proyecto.models;
 
+import java.security.SecureRandom;
+import java.util.Random;
+
 public class Account {
     private int id;
     private String name;
@@ -8,11 +11,12 @@ public class Account {
     private String email;
     private String password;
     private String phoneNumber;
-    private int accNumber;
+    private String accNumber;
     private int balance;
 
 
     public Account(String name, String surname, int age, String email, String password, String phoneNumber){
+        Random rand = new SecureRandom();
         this.name = name;
         this.surname = surname;
         this.age = age;
@@ -20,10 +24,19 @@ public class Account {
         this.password = password;
         this.phoneNumber = phoneNumber;
 
-        this.accNumber = Integer.parseInt(String.format("%d%d%d%d%d", ((int) name.charAt(0)), ((int) name.charAt(1)), ((int) surname.charAt(0)), ((int) surname.charAt(1)), Integer.parseInt(phoneNumber.substring(5, 9))));
+        this.accNumber = String.format("%d%d%d", (int) this.name.charAt(0), (int) this.surname.charAt(0), rand.nextInt(1000000));
     }
 
-    public Account(int id, String name, String surname, int age, String email, String password, String phoneNumber, int AccountNumber, int balance){
+    public Account(int id, String name, String surname, int age, String email, String password){
+        this.id = id;
+        this.name = name;
+        this.surname = surname;
+        this.age = age;
+        this.email = email;
+        this.password = password;
+    }
+
+    public Account(int id, String name, String surname, int age, String email, String password, String phoneNumber, String AccountNumber, int balance){
         this.id = id;
         this.name = name;
         this.surname = surname;
@@ -33,6 +46,18 @@ public class Account {
         this.phoneNumber = phoneNumber;
         this.accNumber = AccountNumber;
         this.balance = balance;
+    }
+
+    public void reset(Account acc){
+        this.id = acc.getId();
+        this.name = acc.getName();
+        this.surname = acc.getSurname();
+        this.age = acc.getAge();
+        this.email = acc.getEmail();
+        this.password = acc.getPassword();
+        this.phoneNumber = acc.getPNumber();
+        this.accNumber = acc.getAccNumber();
+        this.balance = acc.getBalance();
     }
 
     public String getName(){
@@ -83,7 +108,28 @@ public class Account {
         this.phoneNumber = s;
     }
 
-    public int getAccNumber(){
+    public String getAccNumber(){
         return this.accNumber;
+    }
+
+    public int getBalance(){
+        return this.balance;
+    }
+
+    public void setBalance(int newValue){
+        this.balance = newValue;
+    }
+
+    public int getId(){
+        return this.id;
+    }
+
+    @Override
+    public String toString(){
+        return getName() + " " + getSurname() + " $" + getBalance(); 
+    }
+
+    public String getData(){
+        return String.format("%s %s\nEdad: %d\nNumero de telefono: %s\nCorreo Electrónico: %s\nNumero de cuenta: %s\nContraseña: %s", this.name, this.surname, this.age, this.phoneNumber, this.email, this.accNumber, this.password);
     }
 }

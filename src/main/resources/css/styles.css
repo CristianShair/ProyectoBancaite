@@ -6,17 +6,42 @@
     font-family: 'Times New Roman', Times, serif;
 }
 .titulo{
-    -fx-font-size: 26px;
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
 }
 .label{
     -fx-font-size: 16px;
     font-size: 16px;
     -fx-text-fill: black;
 }
+.tinyText{
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+.card{
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-padding: 16;
+}
+.card-title{
+    -fx-font-size: 18;
+    -fx-font-weight: bold;
+}
 .button{
     -fx-background-color: #0300ac;
     background-color: #424242;
     -fx-text-fill: black;
+    -fx-font-size: 14px;
+    font-size: 14px;
+    -fx-border-radius: 5px;
+    border-radius: 5px;
+    -fx-cursor: hand;
+    cursor: hand;
+}
+.button_important{
+    -fx-background-color: #ac0000;
+    background-color: #424242;
+    -fx-text-fill: white;
     -fx-font-size: 14px;
     font-size: 14px;
     -fx-border-radius: 5px;

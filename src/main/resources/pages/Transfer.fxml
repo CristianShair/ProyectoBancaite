@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox
+alignment="TOP_CENTER"
+xmlns:fx="http://javafx.com/fxml/1"
+fx:controller="com.proyecto.controllers.TransferController"
+>
+    <VBox
+    alignment="CENTER_LEFT"
+    >
+        <Button fx:id="btnBack" text="&lt; Volver" onAction="#goBack"/>
+    </VBox>
+    <HBox alignment="CENTER" spacing="5">
+        <Label text="Tu saldo: "/>
+        <Label fx:id="currentBalance"/>
+    </HBox>
+    <Label text="Ingresa la cuenta destino:"/>
+    <TextField fx:id="targetAcc" maxWidth="300"/>
+    <Label text="Ingresa la cantidad a transferir:"/>
+    <TextField fx:id="sentMoney" maxWidth="300"/>
+    <Button fx:id="transfer" text="Transferir" onAction="#transfer"/>
+</VBox>

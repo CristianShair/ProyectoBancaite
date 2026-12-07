@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox
+alignment="TOP_CENTER"
+spacing="15"
+xmlns:fx="http://javafx.com/fxml/1"
+fx:controller="com.proyecto.controllers.MvntController"
+>
+    <VBox alignment="CENTER_LEFT">
+        <Button fx:id="btnBack" text="&lt; Volver" onAction="#goBack"/>
+    </VBox>
+    <HBox alignment="CENTER_LEFT" spacing="5" styleClass="card" maxWidth="300">
+        <Label text="Tu saldo: "/>
+        <Label fx:id="currentBalance" styleClass="titulo"/>
+    </HBox>
+    <Label text="Imgresa una cantidad:"/>
+    <TextField fx:id="mvnAmmount" maxWidth="300"/>
+    <HBox alignment="CENTER" spacing="10">
+        <Button text="Depositar" onAction="#deposit"/>
+        <Button text="Retirar" onAction="#withdraw"/>
+    </HBox>
+</VBox>

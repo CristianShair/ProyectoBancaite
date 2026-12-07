@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.*?>
+
+<VBox
+spacing="15"
+alignment="CENTER"
+xmlns:fx="http://javafx.com/fxml/1"
+fx:controller="com.proyecto.controllers.LoginController"
+>
+    <ImageView fitWidth="280" fitHeight="160" preserveRatio="true" mouseTransparent="true">
+        <image>
+            <Image url="@../css/images/BancaiteLogo.png"/>
+        </image>
+    </ImageView>
+    <Label text="Hola! Procede con el inicio de sesión, por favor.&#10;" styleClass="titulo"/>
+    <Label text="Correo"/>
+    <TextField fx:id="usrEmail" maxWidth="300"></TextField>
+    <Label text="Contraseña"/>
+    <TextField fx:id="usrPsswrd" maxWidth="300"></TextField>
+    <Button fx:id="btnEnter" text="Aceptar" onAction="#checkInfo"></Button>
+    <Label text="A continuación ingresa el código que te enviaremos"/>
+    <HBox alignment="CENTER" spacing="5">
+        <TextField fx:id="inCode" maxWidth="275"></TextField>
+        <Button fx:id="btnCode" text=">" onAction="#checkCode"></Button>
+    </HBox>
+    <Button fx:id="btnBack" text="Volver" onAction="#goBack"></Button>
+</VBox>

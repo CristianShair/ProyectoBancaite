@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox
+alignment="CENTER"
+spacing="25"
+xmlns:fx="http://javafx.com/fxml/1"
+fx:controller="com.proyecto.controllers.LoggedAController"
+>
+    <Label fx:id="adminName"/>
+    <HBox alignment="CENTER">
+        <TextField fx:id="txtSearch" maxWidth="280"/>
+        <Button fx:id="btnSearch" text="Buscar" onAction="#search"/>
+    </HBox>
+    <Label text="Haz click en un usuario para arbir sus detalles" styleClass="tinyText"/>
+    <ListView fx:id="usrList" maxWidth="300" maxHeight="500"/>
+    <Button text="Cerrar Sesión" onAction="#signout"/>
+</VBox>

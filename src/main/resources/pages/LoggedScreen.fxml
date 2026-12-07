@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<ScrollPane
+hbarPolicy="NEVER"
+vbarPolicy="NEVER"
+fitToWidth="true"
+xmlns:fx="http://javafx.com/fxml/1"
+fx:controller="com.proyecto.controllers.LoggedSController"
+>
+    <VBox spacing="15" alignment="TOP_CENTER">
+        <Label text=""/>
+        <Label fx:id="welcomeText" styleClass="titulo" textAlignment="LEFT"/>
+        <Label fx:id="accNumber" textAlignment="LEFT" styleClass="tinyText"/>
+        <VBox styleClass="card" spacing="8" maxWidth="300" alignment="CENTER_LEFT">
+            <Label text="Tu saldo:" styleClass="tinyText"/>
+            <Label fx:id="balanceDisplay"/>
+        </VBox>
+        <HBox alignment="CENTER" spacing="50">
+            <Button fx:id="btnTransfer" text="Transferir" onAction="#transferScreen"/>
+            <Button fx:id="btnMovement" text="Nuevo Movimiento" onAction="#movementsScreen"/>
+        </HBox>
+        <Label text="movimientos"/>
+        <TableView fx:id="tblMovements" maxHeight="250" maxWidth="385">
+            <columns>
+                <TableColumn fx:id="colConcept" text="Concepto" prefWidth="110"/>
+                <TableColumn fx:id="colAmmount" text="Monto" prefWidth="100"/>
+                <TableColumn fx:id="colDate" text="Fecha" prefWidth="170"/>
+            </columns>
+        </TableView>
+        <TableView fx:id="tblTransfers" maxHeight="250" maxWidth="385">
+            <columns>
+                <TableColumn fx:id="colTargetAcc" text="Cuenta Destino" prefWidth="170"/>
+                <TableColumn fx:id="colTransferAmmount" text="Monto" prefWidth="100"/>
+                <TableColumn fx:id="colTransferDate" text="Fecha" prefWidth="170"/>
+            </columns>
+        </TableView>
+        <Button text="Cerrar Sesión" onAction="#signout"/>
+    </VBox>
+</ScrollPane>

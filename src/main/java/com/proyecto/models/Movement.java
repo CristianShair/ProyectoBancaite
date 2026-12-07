@@ -4,7 +4,7 @@ public class Movement {
     private int id_M;
     private int id;
     private int id2;
-    private int accNumber;
+    private String accNumber;
     private String concept;
     private int ammount;
     private String date;
@@ -15,13 +15,13 @@ public class Movement {
         this.date = date;
     }
 
-    public Movement(int accNumber, int ammount, String date){
+    public Movement(String accNumber, int ammount, String date){
         this.accNumber = accNumber;
         this.ammount = ammount;
         this.date = date;
     }
 
-    public Movement(int id, int id2, int accNumber, int ammount, String date){
+    public Movement(int id, int id2, String accNumber, int ammount, String date){
         this.id = id;
         this.id2 = id2;
         this.accNumber = accNumber;
@@ -29,7 +29,7 @@ public class Movement {
         this.date = date;
     }
 
-    public Movement(int id_M, int id, int id2, int accNumber, String concept, int ammount, String date){
+    public Movement(int id_M, int id, int id2, String accNumber, String concept, int ammount, String date){
         this.id_M = id_M;
         this.id = id;
         this.id2 = id2;
@@ -47,7 +47,7 @@ public class Movement {
         return this.id2;
     }
 
-    public int getAccNumber(){
+    public String getAccNumber(){
         return this.accNumber;
     }
 

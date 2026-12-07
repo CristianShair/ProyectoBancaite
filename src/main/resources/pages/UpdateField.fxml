@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox 
+alignment="TOP_CENTER" 
+spacing="25"
+xmlns:fx="http://javafx.com/fxml/1"
+fx:controller="com.proyecto.controllers.UpdateFieldController"
+>
+    <VBox alignment="TOP_LEFT">
+        <Button text="&lt; Volver" onAction="#goBack"/>
+    </VBox>
+    <TextField fx:id="newValue" maxWidth="300"/>
+    <Button text="Actualizar nombre" onAction="#updateName"/>
+    <Button text="Actualizar apellido" onAction="#updateSurname"/>
+    <Button text="Actualizar edad" onAction="#updateAge"/>
+    <Button text="Actualizar correo" onAction="#updateEmail"/>
+    <Button text="Actualizar numero de telefono" onAction="#updatePhoneNumber"/>
+    <Button text="Actualizar contraseña" onAction="#updatePassword"/>
+    <Button text="Actualizar saldo" onAction="#updateBalance"/>
+</VBox>
